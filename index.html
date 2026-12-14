@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hausangebote Tübingen</title>
+<meta name="claude:search" content="Übersicht von Häusern zum Kauf in einer Stadt und ihrem Umkreis, mit Preis, Wohnfläche, Grundstück und Link zum Angebot. Man filtert nach Gebiet, Höchstpreis und Häusern mit mehreren Wohnungen und sieht Preisänderungen. Schlichte Liste im Stil eines Schweizer Fahrplans, schwarz-weiß mit rotem Akzent.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#666,#a0a0a0);--line:light-dark(#ddd,#2c2c2c);--red:#e4002b;--chip:light-dark(#f2f2f2,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{border-top:10px solid var(--ink);padding:28px 0 18px}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 10px}
+.lead{max-width:70ch;color:var(--mut);margin:0}
+.kpi{display:flex;flex-wrap:wrap;gap:12px 40px;margin:24px 0 0}
+.kpi div{font-size:14px;color:var(--mut)}
+.kpi b{display:block;font-stretch:112%;font-weight:800;font-size:40px;line-height:1;color:var(--ink)}
+.kpi .r b{color:var(--red)}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-block:2px solid var(--ink);padding:12px 0}
+.bar .w{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+button,select,input{font:inherit;font-size:16px;color:var(--ink)}
+.seg button{min-height:44px;padding:0 14px;border:2px solid var(--ink);background:var(--bg);cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+label{display:flex;gap:8px;align-items:center;font-weight:600;min-height:44px}
+select{min-height:44px;border:2px solid var(--ink);background:var(--bg);padding:0 8px}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--red)}
+input[type=range]{accent-color:var(--red);width:160px}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h2{font-stretch:112%;font-weight:800;font-size:26px;margin:36px 0 4px;padding-top:12px;border-top:4px solid var(--ink)}
+.sub{color:var(--mut);font-size:14px;margin:0 0 8px}
+.row{display:grid;grid-template-columns:200px 140px minmax(0,1fr) auto;gap:6px 24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.p{font-stretch:112%;font-weight:800;font-size:28px;line-height:1.05;font-variant-numeric:tabular-nums}
+.p small{display:block;font-size:13px;font-weight:600;color:var(--mut);font-stretch:100%;margin-top:4px}
+.p .down{color:var(--red)}
+.t{font-weight:700;font-size:18px;line-height:1.3}
+.facts{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px;margin:4px 0}
+.facts span{white-space:nowrap}
+.note{color:var(--mut);font-size:15px;margin:2px 0 0}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;margin-right:6px;background:var(--chip)}
+.tag.we{background:var(--red);color:#fff}
+.tag.neu{border:2px solid var(--red);color:var(--red);background:none;padding:0 6px}
+.go{align-self:start;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ink);font-weight:700;text-decoration:none;white-space:nowrap}
+.go:hover{background:var(--ink);color:var(--bg)}
+.q{font-size:13px;color:var(--mut)}
+.pic{width:200px;aspect-ratio:4/3;object-fit:cover;background:var(--chip);display:block}.pic.none{display:grid;place-items:center;color:var(--mut);font-size:13px}
+@media(max-width:900px){.row{grid-template-columns:160px minmax(0,1fr)}.pic{width:160px;grid-row:span 2}.go{justify-self:start}}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}.pic{width:100%;grid-row:auto}}
+.empty{padding:24px 0;color:var(--mut)}
+footer{margin:48px 0 0;padding:20px 0 40px;border-top:4px solid var(--ink);font-size:15px}
+footer ul{padding-left:20px;max-width:80ch}
+footer h3{font-size:18px;margin:16px 0 4px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<h1>Häuser zum Kauf in Tübingen und 10 km Umkreis</h1>
+<p class="lead">Bestandshäuser ab 3 Zimmern, Richtpreis 700.000 €, über 1 Mio. nur einzeln. Neubau-Projekte von Hausanbietern (Grundstück plus Musterhaus) sind herausgefiltert. Allein bei der SWP waren das 57 Anzeigen. Häuser mit Einliegerwohnung oder mehreren Wohnungen sind rot markiert.</p>
+<div class="kpi" id="kpi"></div>
+</div></header>
+<div class="bar"><div class="w">
+<div class="seg" id="seg" role="group" aria-label="Gebiet">
+<button data-g="alle" aria-pressed="true">Alle</button><button data-g="Tübingen" aria-pressed="false">Tübingen</button><button data-g="Umgebung" aria-pressed="false">Umkreis 10 km</button><button data-g="Knapp außerhalb" aria-pressed="false">Knapp außerhalb</button>
+</div>
+<label for="max">bis <span id="maxv"></span><input type="range" id="max" min="200000" max="1500000" step="50000" value="1500000"></label>
+<label for="we"><input type="checkbox" id="we">Nur mit ELW / mehreren Wohnungen</label>
+<label for="hk"><input type="checkbox" id="hk">Bekannte ausblenden</label>
+<label for="sort">Sortierung <select id="sort"><option value="preis">Preis aufsteigend</option><option value="km">Entfernung</option><option value="qm">Preis pro m²</option><option value="wfl">Wohnfläche absteigend</option></select></label>
+</div></div>
+<main class="w" id="list"><p class="empty">Lade Angebote …</p></main>
+<footer><div class="w">
+<h3>Woher die Angebote stammen</h3>
+<ul>
+<li>Hauptquelle ist der Immobilienmarkt der Südwest Presse (immo.swp.de). Er zeigt für den Kreis Tübingen die Inserate von ImmoScout24, Immowelt und weiteren Portalen. Der Link führt zum Exposé dort, von dort geht es zum Originalinserat.</li>
+<li>Dazu kommen die Zeitungs-Kleinanzeigen der SWP (kleinanzeigen.swp.de), Kleinanzeigen.de (Tübingen Stadt), Schwarzwälder Bote Immobilien, immobilo, immobilien.de und private-immobilienangebote.de.</li>
+<li>Den GEA-Marktplatz (Reutlinger General-Anzeiger) kann ich noch nicht automatisch auslesen, weil seine Anzeigen nur über eine eingebettete Suche geladen werden.</li>
+<li>Schwäbisches Tagblatt und Tagblatt-Anzeiger: Online habe ich keinen eigenen Immobilienmarkt gefunden.</li>
+<li>Kreissparkasse Tübingen und Volksbank: in dieser Runde nicht erreicht.</li>
+</ul>
+<h3>Hinweise</h3>
+<ul>
+<li>„bekannt“ heißt: Das Angebot war am 14. Dezember schon auf der Liste. Alles, was danach dazukommt, ist mit „Neu“ markiert. Mit „Bekannte ausblenden“ siehst du nur die neuen.</li>
+<li>Entfernungen sind grob geschätzt (Luftlinie zur Tübinger Innenstadt). Rottenburg-Kernstadt liegt mit rund 11 km knapp am Rand.</li>
+<li>Einige Daten stammen aus zwischengespeicherten Portalseiten von Oktober bis Dezember. Vor einer Anfrage bitte prüfen, ob das Angebot noch online ist.</li>
+<li>„–“ bei Zimmern heißt: Die Anzeige nennt keine Zahl. Die Vorschaubilder stammen aus den Inseraten. Mehr Fotos gibt es hinter dem Link.</li>
+</ul>
+<p class="q" id="stand"></p>
+</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const eur=n=>n==null?'Preis auf Anfrage':n.toLocaleString('de-DE')+' €';
+const num=n=>n.toLocaleString('de-DE',{maximumFractionDigits:1});
+let data=[],stand='',g='alle';
+const order=['Tübingen','Umgebung','Knapp außerhalb'];
+const head={'Tübingen':['Tübingen','Stadt und Stadtteile'],'Umgebung':['Umkreis bis 10 km','Dettenhausen, Kusterdingen, Dußlingen, Gomaringen, Ammerbuch, Kirchentellinsfurt, Rottenburg (Rand)'],'Knapp außerhalb':['Knapp außerhalb','12 bis 16 km, nur zur Orientierung']};
+function card(x){
+  const last=x.hist.length?x.hist[x.hist.length-1]:null;
+  let ch='';
+  if(last&&x.preis!=null){const d=x.preis-last.p;ch=`<small class="${d<0?'down':''}">${d<0?'▼':'▲'} ${num(Math.abs(d))} € seit ${esc(last.d==='früher'?'früher':new Date(last.d+'T12:00').toLocaleDateString('de-DE'))} (vorher ${eur(last.p)})</small>`}
+  const qm=x.preis&&x.wfl?`<small>${num(Math.round(x.preis/x.wfl))} €/m²</small>`:'';
+  const f=[`${num(x.wfl)} m² Wohnfläche`,x.grund?`${num(x.grund)} m² Grundstück`:null,`${esc(x.zi)} Zimmer`,x.bj?`Baujahr ${x.bj}`:null,`ca. ${x.km} km`].filter(Boolean);
+  const pic=x.pic?`<img class="pic" src="${esc(x.pic)}" alt="" loading="lazy">`:'<div class="pic none">kein Bild</div>';
+  return `<article class="row">${pic}<div class="p">${eur(x.preis)}${ch}${qm}</div><div>
+  <div>${x.we?'<span class="tag we">ELW / mehrere Wohnungen</span>':''}${x.neu||!x.bekannt?'<span class="tag neu">Neu</span>':'<span class="tag">bekannt</span>'}${x.preis>1000000?'<span class="tag">über 1 Mio.</span>':''}</div>
+  <div class="t">${esc(x.typ)} · ${esc(x.ort)}</div>${x.title?`<div class="q">„${esc(x.title)}“</div>`:''}
+  <div class="facts">${f.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
+  <p class="note">${esc(x.note)}</p><div class="q">Quelle: ${esc(x.q)}</div></div>
+  <a class="go" href="${esc(x.url)}" target="_blank" rel="noopener">Zum Angebot</a></article>`;
+}
+function render(){
+  const max=+$('#max').value, we=$('#we').checked, hk=$('#hk').checked, s=$('#sort').value;
+  try{localStorage.setItem('hk',hk?'1':'')}catch(e){}
+  $('#maxv').textContent=max>=1500000?'alle Preise':eur(max);
+  const key={preis:x=>x.preis??9e9,km:x=>x.km,qm:x=>x.preis?x.preis/x.wfl:9e9,wfl:x=>-x.wfl}[s];
+  const f=data.filter(x=>(g==='alle'||x.g===g)&&(max>=1500000||(x.preis??0)<=max)&&(!we||x.we)&&(!hk||!x.bekannt)).sort((a,b)=>key(a)-key(b));
+  const out=order.filter(k=>g==='alle'||k===g).map(k=>{const xs=f.filter(x=>x.g===k);return `<section><h2>${head[k][0]} <span class="q">(${xs.length})</span></h2><p class="sub">${head[k][1]}</p>${xs.length?xs.map(card).join(''):'<p class="empty">Keine Treffer mit diesen Filtern.</p>'}</section>`}).join('');
+  $('#list').innerHTML=out;
+}
+function kpi(){
+  const inR=data.filter(x=>x.g!=='Knapp außerhalb');
+  const bud=inR.filter(x=>x.preis!=null&&x.preis<=800000).length;
+  const we=inR.filter(x=>x.we).length;
+  const ch=data.filter(x=>x.hist.length).length;
+  $('#kpi').innerHTML=[[inR.length,'Häuser im 10-km-Umkreis'],[bud,'bis 800.000 €'],[we,'mit ELW oder mehreren Wohnungen',1],[ch,'mit Preisänderung']].map(([n,l,r])=>`<div class="${r?'r':''}"><b>${n}</b>${l}</div>`).join('');
+}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;g=b.dataset.g;for(const x of $('#seg').children)x.setAttribute('aria-pressed',x===b);render()});
+try{$('#hk').checked=localStorage.getItem('hk')==='1'}catch(e){}
+for(const id of ['#max','#we','#hk','#sort'])$(id).addEventListener('input',render);
+fetch('data.json').then(r=>r.json()).then(d=>{data=d.items;stand=d.stand;$('#stand').textContent='Stand der Suche: '+new Date(stand+'T12:00').toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'});kpi();render()}).catch(()=>{$('#list').innerHTML='<p class="empty">Die Angebotsliste konnte nicht geladen werden.</p>'});
+}
+</script>
+</body>
+</html>
