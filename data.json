@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-14",
+"stand": "2026-12-15",
 "items": [
 {
 "id": "swp-H8YY8P",
@@ -635,48 +635,6 @@
 "hist": [],
 "seit": "2026-12-14",
 "pic": "img/swp-H8KZLK.jpg",
-"bekannt": true
-},
-{
-"id": "swp-GGFQWT",
-"ort": "Ammerbuch",
-"g": "Umgebung",
-"km": 9,
-"typ": "Einfamilienhaus",
-"title": "Modernisiertes Familienhaus mit Einliegerwohnung und sonnigem Grundstück in Ammerbuch",
-"wfl": 210.0,
-"grund": 455.0,
-"zi": "7",
-"preis": 619000,
-"bj": null,
-"we": true,
-"note": "",
-"url": "https://immo.swp.de/immobilien/modernisiertes-familienhaus-mit-einliegerwohnung-und-sonnigem-grundstueck-in-ammerbuch-GGFQWT",
-"q": "immo.swp.de (Original: immowelt.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-GGFQWT.jpg",
-"bekannt": true
-},
-{
-"id": "swp-H8HC5F",
-"ort": "Dettenhausen",
-"g": "Umgebung",
-"km": 9,
-"typ": "Reihenendhaus, Reihenhaus",
-"title": "Dettenhausen - RUHE OASE DIREKT AM SCHÖNBUCH",
-"wfl": 193.0,
-"grund": 420.0,
-"zi": "6",
-"preis": 649000,
-"bj": null,
-"we": false,
-"note": "Direkt am Schönbuch, ruhig.",
-"url": "https://immo.swp.de/immobilien/dettenhausen-ruhe-oase-direkt-am-schoenbuch-H8HC5F",
-"q": "immo.swp.de (Original: 1a-immobilienmarkt.de) · auch Schwarzwälder Bote / immobilo",
-"hist": [],
-"seit": "2026-12-14",
-"alt": "https://immobilien.schwarzwaelder-bote.de/immobilien/ruhe-oase-direkt-am-schoenbuch-H8GDM9",
 "bekannt": true
 },
 {
@@ -3539,6 +3497,54 @@
 "hist": [],
 "seit": "2026-12-14",
 "bekannt": true
+},
+{
+"id": "swp-H9YBHJ",
+"ort": "Ofterdingen",
+"g": "Knapp außerhalb",
+"km": 12,
+"typ": "Einfamilienhaus",
+"title": "Wohlfühl-EFH mit Wärmepumpe, PV-Speicher & Doppelgarage",
+"wfl": 160.0,
+"grund": 505.0,
+"zi": "5",
+"preis": 745000,
+"bj": null,
+"we": false,
+"note": "",
+"url": "https://immo.swp.de/immobilien/wohlfuehl-efh-mit-waermepumpe-pv-speicher-doppelgarage-H9YBHJ",
+"q": "immo.swp.de (Original: immowelt.de)",
+"hist": [],
+"seit": "2026-12-15",
+"bekannt": false,
+"pic": "img/swp-H9YBHJ.jpg"
+},
+{
+"id": "swp-H8GDVX",
+"ort": "Dettenhausen",
+"g": "Umgebung",
+"km": 9,
+"typ": "Reihenendhaus, Reihenhaus",
+"title": "RUHE OASE DIREKT AM SCHÖNBUCH",
+"wfl": 193.0,
+"grund": 420.0,
+"zi": "6",
+"preis": 649000,
+"bj": null,
+"we": false,
+"note": "Direkt am Schönbuch, ruhig.",
+"url": "https://immo.swp.de/immobilien/ruhe-oase-direkt-am-schoenbuch-H8GDVX",
+"q": "immo.swp.de (Original: 1a-immobilienmarkt.de) · auch Schwarzwälder Bote / immobilo",
+"hist": [],
+"seit": "2026-12-14",
+"bekannt": true,
+"pic": "img/swp-H8GDVX.jpg"
 }
+],
+"ausgeschlossen": [
+"swp-H5HXSQ",
+"swp-H8JSYS",
+"swp-H9NWJT",
+"swp-H9T48Q"
 ]
 }
