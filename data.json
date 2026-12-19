@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-18",
+"stand": "2026-12-19",
 "items": [
 {
 "id": "swp-H8YY8P",
@@ -2165,28 +2165,6 @@
 "bekannt": true
 },
 {
-"id": "swp-GFQ9QS",
-"ort": "Rottenburg",
-"g": "Umgebung",
-"km": 11,
-"typ": "Bungalow",
-"title": "Wohnen in Ruhe und Grün • Gepflegter Bungalow mit flexibler Einteilung in ein bis drei Wohneinheiten",
-"wfl": 350.0,
-"grund": 942.0,
-"zi": "10",
-"preis": 1060000,
-"bj": null,
-"we": true,
-"note": "Gepflegt, in 1 bis 3 Wohnungen teilbar. Knapp über 1 Mio.",
-"url": "https://immo.swp.de/immobilien/wohnen-in-ruhe-und-gruen-gepflegter-bungalow-mit-flexibler-einteilung-in-ein-bis-drei-wohneinheiten-GFQ9QS",
-"q": "immo.swp.de (Original: immobilienscout24.de) · auch Schwarzwälder Bote Immobilien",
-"hist": [],
-"seit": "2026-12-14",
-"alt": "https://immobilien.schwarzwaelder-bote.de/immobilien/wohnen-in-ruhe-und-gruen-gepflegter-bungalow-mit-flexibler-einteilung-in-ein-bis-drei-wohneinheiten-GFQ9QS",
-"pic": "img/swp-GXBQQS.jpg",
-"bekannt": true
-},
-{
 "id": "swp-HB25HC",
 "ort": "Ammerbuch-Poltringen",
 "g": "Umgebung",
@@ -3651,25 +3629,25 @@
 "pic": "img/swp-H2SW2Z.jpg"
 },
 {
-"id": "swp-H94LHL",
-"ort": "Rottenburg",
-"g": "Umgebung",
-"km": 11,
+"id": "swp-HB82DG",
+"ort": "Tübingen",
+"g": "Tübingen",
+"km": 2,
 "typ": "Doppelhaushälfte",
-"title": "DHH",
-"wfl": 85.0,
-"grund": 226,
-"zi": "4",
-"preis": 390000,
-"bj": 1956,
+"title": "Doppelhaushälfte mit Anbau und Apartment sowie großem Hanggarten • Sofort verfügbar",
+"wfl": 151.0,
+"grund": 508.0,
+"zi": "6",
+"preis": 595000,
+"bj": null,
 "we": false,
-"note": "DHH, stadtnahe Lage, Garage, Garten, Keller. Fenster/Türen 2006 erneuert, Ölheizung, Energieklasse H. Frei ab sofort, von privat. Auch als Zeitungsanzeige im SWP-Kleinanzeigenmarkt (12.12.).",
-"url": "https://immo.swp.de/immobilien/dhh-H94LHL",
-"q": "immo.swp.de (Original: unbekannt) · SWP-Kleinanzeigen",
+"note": "",
+"url": "https://immo.swp.de/immobilien/doppelhaushaelfte-mit-anbau-und-apartment-sowie-grossem-hanggarten-sofort-verfuegbar-HB82DG",
+"q": "immo.swp.de (Original: immobilienscout24.de)",
 "hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-H94LHL.jpg",
-"bekannt": true
+"seit": "2026-12-19",
+"bekannt": false,
+"pic": "img/swp-HB82DG.jpg"
 }
 ],
 "ausgeschlossen": [
@@ -3679,6 +3657,7 @@
 "swp-H8TRH4",
 "swp-H9NWJT",
 "swp-H9T48Q",
-"swp-HB6NXZ"
+"swp-HB6NXZ",
+"swp-HB7YTZ"
 ]
 }
