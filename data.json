@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-20",
+"stand": "2026-12-21",
 "items": [
 {
 "id": "swp-H8YY8P",
@@ -3690,6 +3690,27 @@
 "seit": "2026-12-14",
 "pic": "img/swp-H5SVL4.jpg",
 "bekannt": true
+},
+{
+"id": "swp-HBCFQJ",
+"ort": "Tübingen",
+"g": "Tübingen",
+"km": 3,
+"typ": "Haus",
+"title": "Tübingen-Altstadt: 143 m² Altbau-Fachwerk, 5 Zi. & 30 m² Terrasse – Stilvolle Rarität",
+"wfl": 142.88,
+"grund": null,
+"zi": "5",
+"preis": 550000,
+"bj": null,
+"we": false,
+"note": "",
+"url": "https://immo.swp.de/immobilien/tuebingen-altstadt-143-m2-altbau-fachwerk-5-zi-30-m2-terrasse-stilvolle-raritaet-HBCFQJ",
+"q": "immo.swp.de (Original: immowelt.de)",
+"hist": [],
+"seit": "2026-12-21",
+"bekannt": false,
+"pic": "img/swp-HBCFQJ.jpg"
 }
 ],
 "ausgeschlossen": [
