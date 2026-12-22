@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-21",
+"stand": "2026-12-22",
 "items": [
 {
 "id": "swp-H8YY8P",
@@ -1839,27 +1839,6 @@
 "bekannt": true
 },
 {
-"id": "swp-GRTLWC",
-"ort": "Kusterdingen",
-"g": "Umgebung",
-"km": 6,
-"typ": "Einfamilienhaus",
-"title": "Ihr neues Zuhause mit Zukunft: Gepflegtes Einfamilienhaus inkl. Ausbaureserve im Dachgeschoss",
-"wfl": 165.0,
-"grund": 523.0,
-"zi": "6,5",
-"preis": 495000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/ihr-neues-zuhause-mit-zukunft-gepflegtes-einfamilienhaus-inkl-ausbaureserve-im-dachgeschoss-GRTLWC",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-GRTLWC.jpg",
-"bekannt": true
-},
-{
 "id": "swp-GR3QKJ",
 "ort": "Rottenburg am Neckar",
 "g": "Umgebung",
@@ -2713,27 +2692,6 @@
 "hist": [],
 "seit": "2026-12-14",
 "pic": "img/swp-H6L72H.jpg",
-"bekannt": true
-},
-{
-"id": "swp-H5Q5C9",
-"ort": "Rottenburg am Neckar",
-"g": "Umgebung",
-"km": 11,
-"typ": "Doppelhaushälfte",
-"title": "Wohnen mit Potenzial – Doppelhaushälfte mit großem Garten und Garage",
-"wfl": 119.66,
-"grund": 513.0,
-"zi": "5",
-"preis": 255000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/wohnen-mit-potenzial-doppelhaushaelfte-mit-grossem-garten-und-garage-H5Q5C9",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-GSJXJ6.jpg",
 "bekannt": true
 },
 {
@@ -3711,6 +3669,79 @@
 "seit": "2026-12-21",
 "bekannt": false,
 "pic": "img/swp-HBCFQJ.jpg"
+},
+{
+"id": "swp-HBDTG6",
+"ort": "Kusterdingen",
+"g": "Umgebung",
+"km": 6,
+"typ": "Zweifamilienhaus",
+"title": "Haus mit zwei Wohneinheiten",
+"wfl": 130.0,
+"grund": 801.0,
+"zi": "6,5",
+"preis": 440000,
+"bj": null,
+"we": true,
+"note": "",
+"url": "https://immo.swp.de/immobilien/haus-mit-zwei-wohneinheiten-HBDTG6",
+"q": "immo.swp.de (Original: unbekannt)",
+"hist": [],
+"seit": "2026-12-22",
+"bekannt": false,
+"pic": "img/swp-HBDTG6.jpg"
+},
+{
+"id": "swp-HBDLZC",
+"ort": "Rottenburg am Neckar",
+"g": "Umgebung",
+"km": 11,
+"typ": "Doppelhaushälfte",
+"title": "Wohnen mit Potenzial – Doppelhaushälfte mit großem Garten und Garage",
+"wfl": 119.66,
+"grund": 513.0,
+"zi": "5",
+"preis": 240000,
+"bj": null,
+"we": false,
+"note": "",
+"url": "https://immo.swp.de/immobilien/wohnen-mit-potenzial-doppelhaushaelfte-mit-grossem-garten-und-garage-HBDLZC",
+"q": "immo.swp.de (Original: immobilienscout24.de)",
+"hist": [
+{
+"d": "2026-12-22",
+"p": 255000
+}
+],
+"seit": "2026-12-14",
+"pic": "img/swp-GSJXJ6.jpg",
+"bekannt": true
+},
+{
+"id": "swp-GYZW8D",
+"ort": "Gomaringen",
+"g": "Umgebung",
+"km": 10,
+"typ": "Einfamilienhaus",
+"title": "Familien aufgepasst: Schönes, großes Haus mit jeder Menge Entwicklungspotenzial in Gomaringen",
+"wfl": 119.78,
+"grund": 616.0,
+"zi": "4,5",
+"preis": 445000,
+"bj": null,
+"we": false,
+"note": "War einige Tage offline und ist jetzt günstiger wieder eingestellt.",
+"url": "https://immo.swp.de/immobilien/familien-aufgepasst-schoenes-grosses-haus-mit-jeder-menge-entwicklungspotenzial-in-gomaringen-GYZW8D",
+"q": "immo.swp.de (Original: immobilienscout24.de)",
+"hist": [
+{
+"d": "2026-12-18",
+"p": 495000
+}
+],
+"seit": "2026-12-22",
+"bekannt": true,
+"pic": "img/swp-GYZW8D.jpg"
 }
 ],
 "ausgeschlossen": [
@@ -3723,6 +3754,7 @@
 "swp-HB6NXZ",
 "swp-HB7YTZ",
 "swp-HB98GQ",
-"swp-HB9TQB"
+"swp-HB9TQB",
+"swp-HBCPKX"
 ]
 }
