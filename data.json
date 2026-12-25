@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-24",
+"stand": "2026-12-25",
 "items": [
 {
 "id": "swp-H8YY8P",
@@ -1024,48 +1024,6 @@
 "hist": [],
 "seit": "2026-12-14",
 "pic": "img/swp-GLXXYL.jpg",
-"bekannt": true
-},
-{
-"id": "swp-H64XTM",
-"ort": "Tübingen",
-"g": "Tübingen",
-"km": 3,
-"typ": "Einfamilienhaus",
-"title": "Besondere Immobilie mit Potenzial zur Entfaltung in zentraler Lage",
-"wfl": 107.0,
-"grund": 296.0,
-"zi": "3",
-"preis": 489000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/besondere-immobilie-mit-potenzial-zur-entfaltung-in-zentraler-lage-H64XTM",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-H64XTM.jpg",
-"bekannt": true
-},
-{
-"id": "swp-H64XV4",
-"ort": "Tübingen",
-"g": "Tübingen",
-"km": 3,
-"typ": "Einfamilienhaus",
-"title": "Wohnhaus mit Entwicklungspotenzial mitten in Tübingen!",
-"wfl": 174.0,
-"grund": 268.0,
-"zi": "9,5",
-"preis": 469000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/wohnhaus-mit-entwicklungspotenzial-mitten-in-tuebingen-H64XV4",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-H64XV4.jpg",
 "bekannt": true
 },
 {
@@ -3746,27 +3704,6 @@
 "seit": "2026-12-24",
 "bekannt": false,
 "pic": "img/swp-HBHN3Y.jpg"
-},
-{
-"id": "swp-H9FDVT",
-"ort": "Tübingen",
-"g": "Tübingen",
-"km": 2,
-"typ": "Reihenendhaus",
-"title": "Stadtnah wohnen, im Grünen leben – Familienfreundliches Reihenmittelhaus mit eigenem Garten und attr",
-"wfl": 129.0,
-"grund": 254.0,
-"zi": "5",
-"preis": 766000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/stadtnah-wohnen-im-gruenen-leben-familienfreundliches-reihenmittelhaus-mit-eigenem-garten-und-attraktiver-halbebenenarchitektur-H9FDVT",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-H976SX.jpg",
-"bekannt": true
 },
 {
 "id": "swp-H9Z2ND",
