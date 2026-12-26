@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-25",
+"stand": "2026-12-26",
 "items": [
 {
 "id": "swp-H8YY8P",
@@ -1781,27 +1781,6 @@
 "bekannt": true
 },
 {
-"id": "swp-GQHXM9",
-"ort": "Rottenburg am Neckar",
-"g": "Umgebung",
-"km": 11,
-"typ": "Bauernhaus",
-"title": "Haus mit Garten & Terrasse In Rottenburg Scheune optional (plus 100.000€) Vermietet an seriöse WG",
-"wfl": 134.0,
-"grund": 134.0,
-"zi": "8",
-"preis": 420000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/haus-mit-garten-terrasse-in-rottenburg-scheune-optional-plus-100-000eu-vermietet-an-serioese-wg-GQHXM9",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-14",
-"pic": "img/swp-GQHXM9.jpg",
-"bekannt": true
-},
-{
 "id": "tue-rmh-erbbau",
 "ort": "Tübingen (72072)",
 "g": "Tübingen",
@@ -3486,32 +3465,6 @@
 "pic": "img/swp-HBDTG6.jpg"
 },
 {
-"id": "swp-HBDLZC",
-"ort": "Rottenburg am Neckar",
-"g": "Umgebung",
-"km": 11,
-"typ": "Doppelhaushälfte",
-"title": "Wohnen mit Potenzial – Doppelhaushälfte mit großem Garten und Garage",
-"wfl": 119.66,
-"grund": 513.0,
-"zi": "5",
-"preis": 240000,
-"bj": null,
-"we": false,
-"note": "",
-"url": "https://immo.swp.de/immobilien/wohnen-mit-potenzial-doppelhaushaelfte-mit-grossem-garten-und-garage-HBDLZC",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [
-{
-"d": "2026-12-22",
-"p": 255000
-}
-],
-"seit": "2026-12-14",
-"pic": "img/swp-GSJXJ6.jpg",
-"bekannt": true
-},
-{
 "id": "swp-GYZW8D",
 "ort": "Gomaringen",
 "g": "Umgebung",
@@ -3557,27 +3510,6 @@
 "seit": "2026-12-23",
 "bekannt": true,
 "pic": "img/swp-HBGN8V.jpg"
-},
-{
-"id": "swp-HBGKRR",
-"ort": "Kusterdingen",
-"g": "Umgebung",
-"km": 6,
-"typ": "Doppelhaushälfte",
-"title": "Exklusives Einfamilienhaus mit moderner Ausstattung, Sauna und schönem Grundstück in Mähringen",
-"wfl": 178.0,
-"grund": 390.0,
-"zi": "7",
-"preis": 749000,
-"bj": null,
-"we": true,
-"note": "",
-"url": "https://immo.swp.de/immobilien/exklusives-einfamilienhaus-mit-moderner-ausstattung-sauna-und-schoenem-grundstueck-in-maehringen-HBGKRR",
-"q": "immo.swp.de (Original: immobilienscout24.de)",
-"hist": [],
-"seit": "2026-12-23",
-"bekannt": false,
-"pic": "img/swp-HBGKRR.jpg"
 },
 {
 "id": "swp-HBGH4P",
@@ -3706,7 +3638,27 @@
 "pic": "img/swp-HBHN3Y.jpg"
 },
 {
-"id": "swp-H9Z2ND",
+"id": "swp-HBLV28",
+"ort": "Tübingen",
+"g": "Tübingen",
+"km": 2,
+"typ": "Einfamilienhaus",
+"title": "Freistehendes Einfamilienhaus mit 670 m² Grundstück und Garage in Tübingen",
+"wfl": 120.0,
+"grund": 670.0,
+"zi": "6",
+"preis": 899000,
+"bj": null,
+"we": true,
+"note": "",
+"url": "https://immo.swp.de/immobilien/freistehendes-einfamilienhaus-mit-670-m2-grundstueck-und-garage-in-tuebingen-HBLV28",
+"q": "immo.swp.de (Original: regionalimmobilien24.de)",
+"hist": [],
+"seit": "2026-12-26",
+"bekannt": false
+},
+{
+"id": "swp-HBLMX3",
 "ort": "Ammerbuch-Poltringen",
 "g": "Umgebung",
 "km": 10,
@@ -3719,13 +3671,60 @@
 "bj": 1947,
 "we": false,
 "note": "Mit großer Scheune, viel Ausbaupotenzial.",
-"url": "https://immo.swp.de/immobilien/charmantes-bauernhaus-mit-weitlaeufiger-scheune-auf-994-m2-raum-fuer-ihre-kreativen-ideen-H9Z2ND",
+"url": "https://immo.swp.de/immobilien/charmantes-bauernhaus-mit-weitlaeufiger-scheune-auf-994-m2-raum-fuer-ihre-kreativen-ideen-HBLMX3",
 "q": "immo.swp.de (Original: immobilienscout24.de) · auch Schwarzwälder Bote Immobilien",
 "hist": [],
 "seit": "2026-12-14",
 "alt": "https://immobilien.schwarzwaelder-bote.de/immobilien/charmantes-bauernhaus-mit-weitlaeufiger-scheune-auf-994-m2-raum-fuer-ihre-kreativen-ideen-H8YSHS",
 "pic": "img/swp-H9CH8H.jpg",
 "bekannt": true
+},
+{
+"id": "swp-HBLDVZ",
+"ort": "Rottenburg am Neckar",
+"g": "Umgebung",
+"km": 11,
+"typ": "Doppelhaushälfte",
+"title": "Wohnen mit Potenzial – Doppelhaushälfte mit großem Garten und Garage",
+"wfl": 119.66,
+"grund": 513.0,
+"zi": "5",
+"preis": 240000,
+"bj": null,
+"we": false,
+"note": "",
+"url": "https://immo.swp.de/immobilien/wohnen-mit-potenzial-doppelhaushaelfte-mit-grossem-garten-und-garage-HBLDVZ",
+"q": "immo.swp.de (Original: immobilienscout24.de)",
+"hist": [
+{
+"d": "2026-12-22",
+"p": 255000
+}
+],
+"seit": "2026-12-14",
+"pic": "img/swp-GSJXJ6.jpg",
+"bekannt": true
+},
+{
+"id": "swp-H9YBHJ",
+"ort": "Ofterdingen",
+"g": "Knapp außerhalb",
+"km": 12,
+"typ": "Einfamilienhaus",
+"title": "Wohlfühl-EFH mit Wärmepumpe, PV-Speicher & Doppelgarage",
+"wfl": 160.0,
+"grund": 505.0,
+"zi": "5",
+"preis": 745000,
+"bj": null,
+"we": false,
+"note": "War kurz offline und ist wieder eingestellt.",
+"url": "https://immo.swp.de/immobilien/wohlfuehl-efh-mit-waermepumpe-pv-speicher-doppelgarage-H9YBHJ",
+"q": "immo.swp.de (Original: immowelt.de)",
+"hist": [],
+"seit": "2026-12-26",
+"bekannt": true,
+"pic": "img/swp-H9YBHJ.jpg"
 }
 ],
 "ausgeschlossen": [
@@ -3741,6 +3740,7 @@
 "swp-HB98GQ",
 "swp-HB9TQB",
 "swp-HBCPKX",
-"swp-HBGN92"
+"swp-HBGN92",
+"swp-HBLLPV"
 ]
 }
