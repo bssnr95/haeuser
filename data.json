@@ -1,5 +1,5 @@
 {
-"stand": "2026-12-29",
+"stand": "2026-12-30",
 "items": [
 {
 "id": "swp-H96B6L",
@@ -1726,28 +1726,6 @@
 "bekannt": true
 },
 {
-"id": "swp-H2F7T8",
-"ort": "Rottenburg am Neckar / Hailfingen",
-"g": "Knapp außerhalb",
-"km": 16,
-"typ": "Einfamilienhaus",
-"title": "Großzügiges Haus in ruhiger Lage mit Einliegerwohnung und herrlichem Talblick",
-"wfl": 239.0,
-"grund": 625.0,
-"zi": "7",
-"preis": 560000,
-"bj": null,
-"we": true,
-"note": "Ruhige Lage, Talblick.",
-"url": "https://immo.swp.de/immobilien/grosszuegiges-haus-in-ruhiger-lage-mit-einliegerwohnung-und-herrlichem-talblick-H2F7T8",
-"q": "immo.swp.de (Original: immobilienscout24.de) · auch Schwarzwälder Bote Immobilien",
-"hist": [],
-"seit": "2026-12-14",
-"alt": "https://immobilien.schwarzwaelder-bote.de/immobilien/grosszuegiges-haus-in-ruhiger-lage-mit-einliegerwohnung-und-herrlichem-talblick-H2F7T8",
-"pic": "img/swp-H2697Y.jpg",
-"bekannt": true
-},
-{
 "id": "swp-GSPBD7",
 "ort": "Tübingen",
 "g": "Tübingen",
@@ -3320,26 +3298,6 @@
 "pic": "img/swp-HBHN3Y.jpg"
 },
 {
-"id": "swp-HBLV28",
-"ort": "Tübingen",
-"g": "Tübingen",
-"km": 2,
-"typ": "Einfamilienhaus",
-"title": "Freistehendes Einfamilienhaus mit 670 m² Grundstück und Garage in Tübingen",
-"wfl": 120.0,
-"grund": 670.0,
-"zi": "6",
-"preis": 899000,
-"bj": null,
-"we": true,
-"note": "",
-"url": "https://immo.swp.de/immobilien/freistehendes-einfamilienhaus-mit-670-m2-grundstueck-und-garage-in-tuebingen-HBLV28",
-"q": "immo.swp.de (Original: regionalimmobilien24.de)",
-"hist": [],
-"seit": "2026-12-26",
-"bekannt": false
-},
-{
 "id": "swp-HBLDVZ",
 "ort": "Rottenburg am Neckar",
 "g": "Umgebung",
@@ -3566,6 +3524,68 @@
 "seit": "2026-12-14",
 "pic": "img/swp-GVLKM5.jpg",
 "bekannt": true
+},
+{
+"id": "swp-H9CFRD",
+"ort": "Kirchentellinsfurt",
+"g": "Umgebung",
+"km": 8,
+"typ": "Mehrfamilienhaus",
+"title": "Ein Immobilienensemble voller Möglichkeiten. Vom Familienwohnsitz zum Mehrfamilienhaus?",
+"wfl": 205.0,
+"grund": 679.0,
+"zi": "11",
+"preis": 739000,
+"bj": null,
+"we": true,
+"note": "War kurz offline und ist wieder eingestellt.",
+"url": "https://immo.swp.de/immobilien/ein-immobilienensemble-voller-moeglichkeiten-vom-familienwohnsitz-zum-mehrfamilienhaus-H9CFRD",
+"q": "immo.swp.de (Original: immobilienscout24.de)",
+"hist": [],
+"seit": "2026-12-30",
+"bekannt": true,
+"pic": "img/swp-H9CFRD.jpg"
+},
+{
+"id": "swp-HBR34X",
+"ort": "Tübingen",
+"g": "Tübingen",
+"km": 2,
+"typ": "Einfamilienhaus",
+"title": "Freistehendes Einfamilienhaus mit 670 m² Grundstück und Garage in Tübingen",
+"wfl": 120.0,
+"grund": 670.0,
+"zi": "6",
+"preis": 899000,
+"bj": null,
+"we": true,
+"note": "",
+"url": "https://immo.swp.de/immobilien/freistehendes-einfamilienhaus-mit-670-m2-grundstueck-und-garage-in-tuebingen-HBR34X",
+"q": "immo.swp.de (Original: regionalimmobilien24.de)",
+"hist": [],
+"seit": "2026-12-26",
+"bekannt": false
+},
+{
+"id": "swp-H55XJJ",
+"ort": "Dußlingen",
+"g": "Umgebung",
+"km": 8,
+"typ": "Einfamilienhaus",
+"title": "Ein kleines Juwel",
+"wfl": 111.0,
+"grund": 794.0,
+"zi": "5,5",
+"preis": 498000,
+"bj": null,
+"we": false,
+"note": "War kurz offline und ist wieder eingestellt.",
+"url": "https://immo.swp.de/immobilien/ein-kleines-juwel-H55XJJ",
+"q": "immo.swp.de (Original: immobilienscout24.de)",
+"hist": [],
+"seit": "2026-12-30",
+"bekannt": true,
+"pic": "img/swp-H55XJJ.jpg"
 }
 ],
 "ausgeschlossen": [
@@ -3593,6 +3613,8 @@
 "swp-HBPWPS",
 "swp-HBPWRN",
 "swp-HBPZNZ",
-"swp-HBPZQ3"
+"swp-HBPZQ3",
+"swp-HBR9YX",
+"swp-HBSB4C"
 ]
 }
